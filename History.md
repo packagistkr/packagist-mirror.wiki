@@ -29,3 +29,16 @@
 
 ### 2018-09-14
 - HA 구성용 서버 셋팅 시작
+
+### 2018-09-16
+- ncloud Cloud Funtions 를 이용한 모니터링 시작
+- ncloud에 스탠바이 서버 추가
+
+### 2018-09-17
+- ncloud Cloud Functions + cloudflare api를 이용한 dns failover 구성 추가
+
+### 2018-09-18
+- ncloud Cloud Functions 비정상 요금 청구 발생 및 복구
+
+### 2018-09-22
+- ncloud 서버 원인 불명의 이유로 서버 다운 발생
