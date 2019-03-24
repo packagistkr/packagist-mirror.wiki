@@ -42,3 +42,11 @@
 
 ### 2018-09-22
 - ncloud 서버 원인 불명의 이유로 서버 다운 발생
+
+
+### 2018-12
+- KT 서버 업그레이드
+  - 라이젠 1600, RAM 16G, NVME 512G
+
+### 2019-03-23
+- [해외 미러 대상 리스트에 포함 될 가능성 인지](https://github.com/Webysther/packagist-mirror/commit/986ad76522c31f113bb454eecfa3b60343f2bac7)
