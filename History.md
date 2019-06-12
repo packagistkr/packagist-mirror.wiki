@@ -50,3 +50,7 @@
 
 ### 2019-03-23
 - [해외 미러 대상 리스트에 포함 될 가능성 인지](https://github.com/Webysther/packagist-mirror/commit/986ad76522c31f113bb454eecfa3b60343f2bac7)
+
+### 2019-06-12
+- 라라벨 채팅방에서 접속이 불안정하다는 사례 접수
+- AWS 이전 검토 시작
